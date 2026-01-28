@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Share Your Story</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6f6f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        textarea {
+            width: 100%;
+            height: 150px;
+            padding: 10px;
+            margin-top: 10px;
+            resize: none;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 10px;
+            padding: 10px;
+            background: #8b0000;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .note {
+            font-size: 12px;
+            color: gray;
+            margin-top: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Share Your Story</h2>
+
+    <form method="POST" action="http://localhost:8080/submit">
+        <textarea name="story" maxlength="500"
+          placeholder="Write your experience here (anonymous)..."
+          required></textarea>
+
+        <button type="submit">Submit Safely</button>
+    </form>
+
+    <div class="note">
+        We do not collect names, phone numbers, or location.<br>
+        If you are in danger, seek immediate help.
+    </div>
+</div>
+
+</body>
+</html>
